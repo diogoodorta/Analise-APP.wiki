@@ -7,10 +7,11 @@ Tipo e Organização do Conteúdo:
 
 Estrutura de Navegação:
 	O iFood possui uma barra de navegação na parte inferior da tela que permite ao usuário alternar entre as diferentes seções do aplicativo, como "Explorar", "Pedidos" e "Perfil". Além disso, o usuário pode pesquisar por restaurantes específicos, pratos ou cozinhas.
+![76155045-4b843200-60c5-11ea-92c8-64ee790167ff](https://user-images.githubusercontent.com/101647390/235268432-4eaec99f-9e44-49e4-b085-764fa9ed5786.png)
+
 
 Disposição dos Elementos na Tela:
 	O iFood apresenta menus de restaurantes em forma de lista ou grade, com imagens dos pratos e opções de personalização. A página inicial exibe os restaurantes mais próximos com base na localização do usuário, e o aplicativo também usa ícones de categorias de cozinha para ajudar os usuários a navegar.
-
 ![e](https://user-images.githubusercontent.com/101647390/235268321-e95ce235-3f3d-4d2c-84d5-9cb58ce5c161.jpg)
 
 
