@@ -13,6 +13,6 @@ Disposição dos Elementos na Tela:
 
 Tipo de Conteúdo Online e Offline:
 	O iFood requer uma conexão com a internet para exibir os menus atualizados e permitir que os usuários façam pedidos. No entanto, algumas seções do aplicativo, como a seção de promoções, podem ser visualizadas offline.
-Tipos Possíveis de Elementos na Tela:
 
+Tipos Possíveis de Elementos na Tela:
 	Botões, textos, imagens, listas, grades, ícones, campos de entrada, caixas de seleção.
