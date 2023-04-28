@@ -5,7 +5,7 @@ Tipo e Organização do Conteúdo:
 
 Estrutura de Navegação:
 	O Uber Eats possui uma barra de navegação na parte inferior da tela que permite ao usuário alternar entre as diferentes seções do aplicativo, como "Explorar", "Pedidos" e "Perfil". Além disso, o usuário pode pesquisar por restaurantes específicos, pratos ou cozinhas.
-![ototo](https://user-images.githubusercontent.com/101647390/235269321-c7658ad7-5e9b-4823-9802-e205d3b334ab.jpg)
+                                ![ototo](https://user-images.githubusercontent.com/101647390/235269321-c7658ad7-5e9b-4823-9802-e205d3b334ab.jpg)
 
 
 Disposição dos Elementos na Tela:
